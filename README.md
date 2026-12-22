@@ -7,6 +7,8 @@ TypeScript, React, React Native and Tauri.
 
 **Web · iOS · Android · macOS · Windows · Linux**
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 🚧 Under Development
 
 </div>
@@ -80,3 +82,7 @@ minesweeper/
 - [ ] Android and iOS applications
 - [ ] Desktop applications
 - [ ] Cross-platform distribution
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE).
