@@ -1,3 +1,4 @@
+<div align="center">
 # 💣 Minesweeper
 
 A cross-platform take on the classic logic puzzle game, built with
