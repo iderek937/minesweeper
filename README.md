@@ -1,5 +1,5 @@
 <div align="center">
-  
+
 # 💣 Minesweeper
 
 A cross-platform take on the classic logic puzzle game, built with
@@ -39,16 +39,16 @@ Native mobile application and a Tauri desktop application.
 
 ## Tech Stack
 
-| Area | Technology |
-| --- | --- |
-| Language | TypeScript |
-| Web | React, Vite |
-| Mobile | React Native, Expo |
-| Desktop | Tauri, Rust |
-| Styling | CSS Modules, React Native StyleSheet |
-| Testing | Vitest, React Testing Library |
-| Package management | pnpm Workspaces |
-| CI/CD | GitHub Actions |
+| Area               | Technology                           |
+| ------------------ | ------------------------------------ |
+| Language           | TypeScript                           |
+| Web                | React, Vite                          |
+| Mobile             | React Native, Expo                   |
+| Desktop            | Tauri, Rust                          |
+| Styling            | CSS Modules, React Native StyleSheet |
+| Testing            | Vitest, React Testing Library        |
+| Package management | pnpm Workspaces                      |
+| CI/CD              | GitHub Actions                       |
 
 ## Architecture
 

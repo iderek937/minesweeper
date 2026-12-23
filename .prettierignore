@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+
+# Package manager generated files
+pnpm-lock.yaml
+
+# Generated TypeScript information
+*.tsbuildinfo
